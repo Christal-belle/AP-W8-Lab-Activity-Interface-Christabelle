@@ -1,7 +1,7 @@
 package w8;
 
 public class Invoice implements Payable {
-    private String partNumber;
+    private final String partNumber;
     private final int quantity;
     private final double pricePerItem;
 

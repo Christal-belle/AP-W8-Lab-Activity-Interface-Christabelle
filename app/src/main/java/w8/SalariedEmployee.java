@@ -1,7 +1,7 @@
 package w8;
 
 public class SalariedEmployee extends Employee {
-    private double weeklySalary;
+    private final double weeklySalary;
 
     public SalariedEmployee(String name, String id, double salary) {
         super(name, id);
